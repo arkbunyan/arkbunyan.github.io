@@ -51,21 +51,25 @@ export default function App() {
           <p className="flat">
             {elsewhere.map((link, i) => (
               <span key={link.text}>
-                <a
-                  href={link.href}
-                  aria-label={link.text}
-                  {...(link.href?.startsWith("http") ? { target: "_blank", rel: "noreferrer" } : {})}
-                >
+                {link.href ? (
+                  <a
+                    href={link.href}
+                    aria-label={link.text}
+                    {...(link.href.startsWith("http") ? { target: "_blank", rel: "noreferrer" } : {})}
+                  >
+                    <SplitText>{link.text}</SplitText>
+                  </a>
+                ) : (
                   <SplitText>{link.text}</SplitText>
-                </a>
+                )}
                 {i < elsewhere.length - 1 ? ", " : "."}
               </span>
             ))}
           </p>
         </Section>
 
-        <footer aria-label={profile.location}>
-          <SplitText>{profile.location}</SplitText>
+        <footer aria-label={profile.email}>
+          <SplitText>{profile.email}</SplitText>
         </footer>
       </main>
     </>

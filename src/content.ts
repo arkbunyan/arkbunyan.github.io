@@ -14,7 +14,7 @@ export type Project = {
 export const profile = {
   name: "Ark Bunyan",
   subtitle: "Computer science, Princeton \u201928",
-  location: "Los Angeles & Princeton.",
+  email: "arkbunyan[a]princeton.edu",
   intro: [
     { text: "I\u2019m an undergraduate researcher at the " },
     { text: "Vision & Learning Lab", href: "https://pvl.cs.princeton.edu/" },
@@ -48,7 +48,7 @@ export const stack =
   "C++, Python, Java, Go, PyTorch, React, Flask, PostgreSQL, Slurm";
 
 export const elsewhere: Segment[] = [
-  { text: "GitHub", href: "https://github.com/arkbunyan" },
   { text: "LinkedIn", href: "https://www.linkedin.com/in/arkbunyan" },
-  { text: "email", href: "mailto:arkbunyan@princeton.edu" },
+  { text: "GitHub", href: "https://github.com/arkbunyan" },
+  { text: "Resume", href: "/assets/ark-bunyan-resume.pdf" },
 ];
