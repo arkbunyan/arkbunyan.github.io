@@ -13,7 +13,7 @@ export type Project = {
 
 export const profile = {
   name: "Ark Bunyan",
-  subtitle: "Computer science, Princeton \u201928",
+  subtitle: "Computer Science @ Princeton",
   email: "arkbunyan[a]princeton.edu",
   intro: [
     { text: "I\u2019m an undergraduate researcher at the " },
