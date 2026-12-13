@@ -15,7 +15,7 @@ export default function useTheme() {
   const [mode, setMode] = useState<Mode>(() => {
     const preset = document.documentElement.getAttribute("data-mode");
     if (preset === "dark" || preset === "light") return preset;
-    return stored() ?? (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    return stored() ?? (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
   });
 
   useEffect(() => {

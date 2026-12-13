@@ -14,7 +14,7 @@ export type Project = {
 export const profile = {
   name: "Ark Bunyan",
   subtitle: "Computer Science @ Princeton",
-  email: "arkbunyan[a]princeton.edu",
+  email: "arkbunyan@princeton.edu",
   intro: [
     { text: "I\u2019m an undergraduate researcher at the " },
     { text: "Vision & Learning Lab", href: "https://pvl.cs.princeton.edu/" },
